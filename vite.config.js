@@ -2,15 +2,16 @@ import fs from 'fs';
 import { resolve } from 'path';
 import { defineConfig } from 'vite';
 import { getHeaderHtml, getFooterHtml } from './src/core/layout-template.js';
+import { smartAssetInlinerPlugin } from './scripts/vite-inliner.js';
 
 function getHtmlInputs() {
   const inputs = {};
-  const scanDirs = ['', 'pages', 'items'];
-  
+  const scanDirs = ['', 'pages', 'items', 'styles'];
+
   scanDirs.forEach((dir) => {
     const fullDir = resolve(__dirname, dir);
     if (!fs.existsSync(fullDir)) return;
-    
+
     const entries = fs.readdirSync(fullDir, { withFileTypes: true });
     entries.forEach((entry) => {
       if (entry.name === 'dist' || entry.name === 'node_modules') return;
@@ -26,7 +27,7 @@ function getHtmlInputs() {
       }
     });
   });
-  
+
   return inputs;
 }
 
@@ -68,98 +69,10 @@ function layoutConsistencyPlugin(isProd) {
           '<link rel="icon" type="image/svg+xml" href="/favicon.svg">\n  <link rel="stylesheet"'
         );
       }
-      if (headerRegex.test(result)) {
-        result = result.replace(headerRegex, header);
-      }
-      if (footerRegex.test(result)) {
-        result = result.replace(footerRegex, footer);
-      }
+      if (headerRegex.test(result)) result = result.replace(headerRegex, header);
+      if (footerRegex.test(result)) result = result.replace(footerRegex, footer);
 
       return isProd ? minifyHtml(result) : result;
-    }
-  };
-}
-
-function smartAssetInlinerPlugin(isProd) {
-  const CSS_INLINE_LIMIT = 24 * 1024; // Inline CSS up to 24 KB (~5 KB gzipped)
-  const JS_INLINE_LIMIT = 5 * 1024;   // Inline critical JS up to 5 KB
-
-  return {
-    name: 'smart-asset-inliner-plugin',
-    enforce: 'post',
-    apply: 'build',
-    closeBundle() {
-      if (!isProd) return;
-      const distDir = resolve(__dirname, 'dist');
-      if (!fs.existsSync(distDir)) return;
-
-      const assetsDir = resolve(distDir, 'assets');
-      if (!fs.existsSync(assetsDir)) return;
-
-      const cssFiles = fs.readdirSync(assetsDir).filter(f => f.endsWith('.css'));
-      const cssFileName = cssFiles[0] || '';
-      let cssContent = '';
-      let cssSize = 0;
-      if (cssFileName) {
-        cssContent = fs.readFileSync(resolve(assetsDir, cssFileName), 'utf8');
-        cssSize = Buffer.byteLength(cssContent, 'utf8');
-      }
-
-      const jsFiles = fs.readdirSync(assetsDir).filter(f => f.startsWith('main-') && f.endsWith('.js'));
-      const jsFileName = jsFiles[0] || '';
-      let jsContent = '';
-      let jsSize = 0;
-      if (jsFileName) {
-        jsContent = fs.readFileSync(resolve(assetsDir, jsFileName), 'utf8');
-        jsSize = Buffer.byteLength(jsContent, 'utf8');
-      }
-
-      const htmlFiles = [];
-      function collectHtml(dir) {
-        fs.readdirSync(dir, { withFileTypes: true }).forEach(entry => {
-          const res = resolve(dir, entry.name);
-          if (entry.isDirectory() && entry.name !== 'assets') {
-            collectHtml(res);
-          } else if (entry.isFile() && entry.name.endsWith('.html')) {
-            htmlFiles.push(res);
-          }
-        });
-      }
-      collectHtml(distDir);
-
-      const linkRegex = cssFileName ? new RegExp(`<link[^>]+href="[/]?[^"]*${cssFileName}"[^>]*>`, 'gi') : null;
-      const jsRegex = /<script\s+type="module"\s+crossorigin\s+src="(\/assets\/[^"]+\.js)"><\/script>/gi;
-
-      htmlFiles.forEach(file => {
-        let content = fs.readFileSync(file, 'utf8');
-        if (linkRegex) {
-          if (cssSize <= CSS_INLINE_LIMIT) {
-            content = content.replace(linkRegex, `<style>${cssContent}</style>`);
-          } else {
-            content = content.replace(linkRegex, `<link rel="preload" href="/assets/${cssFileName}" as="style"><link rel="stylesheet" href="/assets/${cssFileName}">`);
-          }
-        }
-
-        if (jsSize > 0 && jsSize <= JS_INLINE_LIMIT) {
-          content = content.replace(jsRegex, '');
-          content = content.replace('</body>', `<script type="module">${jsContent}</script></body>`);
-        } else {
-          const jsMatch = content.match(jsRegex);
-          if (jsMatch && jsMatch.length > 0) {
-            content = content.replace(jsRegex, '');
-            content = content.replace('</body>', `${jsMatch.join('')}</body>`);
-          }
-        }
-        fs.writeFileSync(file, content, 'utf8');
-      });
-
-      console.log(`[Smart Asset Inliner] Processed ${htmlFiles.length} HTML files (CSS: ${cssSize <= CSS_INLINE_LIMIT ? 'Inlined' : 'External'}, JS: ${jsSize <= JS_INLINE_LIMIT ? 'Inlined' : 'External'}).`);
-      if (cssSize > CSS_INLINE_LIMIT) {
-        console.warn(`[Lighthouse Guard] CSS (${(cssSize / 1024).toFixed(2)} KB) exceeds ${CSS_INLINE_LIMIT / 1024} KB inline budget and will be render-blocking.`);
-      }
-      if (jsSize > JS_INLINE_LIMIT) {
-        console.warn(`[Lighthouse Guard] JS (${(jsSize / 1024).toFixed(2)} KB) exceeds ${JS_INLINE_LIMIT / 1024} KB inline budget.`);
-      }
     }
   };
 }
@@ -170,7 +83,7 @@ export default defineConfig(({ command, mode }) => {
   return {
     plugins: [
       layoutConsistencyPlugin(isProd),
-      smartAssetInlinerPlugin(isProd)
+      smartAssetInlinerPlugin(__dirname, isProd)
     ],
     esbuild: {
       drop: isProd ? ['console', 'debugger'] : []

@@ -168,6 +168,10 @@
   color: var(--color-accent);
 }
 
+.hero-img-dark { display: none; }
+:root[data-ui='graphite'] .hero-img-light { display: none; }
+:root[data-ui='graphite'] .hero-img-dark { display: block; }
+
 @media (max-width: 720px) {
   .spec-ledger {
     grid-template-columns: repeat(2, 1fr);

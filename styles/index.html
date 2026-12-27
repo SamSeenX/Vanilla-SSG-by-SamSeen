@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page Styles · VanillaSSG</title>
+  <meta name="description" content="Explore 9 responsive landing page archetypes built with VanillaSSG, from technical specs and game showcases to magazines, directories, cozy pastel, and playful themes.">
+    <!-- Search Engine Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <!-- Canonical & OpenGraph -->
+  <meta property="og:site_name" content="VanillaSSG">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Landing Page Styles · VanillaSSG">
+  <meta property="og:description" content="Explore 9 responsive landing page archetypes built with VanillaSSG, from technical specs and game showcases to magazines, directories, cozy pastel, and playful themes.">
+  <meta property="og:url" content="https://ssg.samseen.dev/styles/">
+  <meta property="og:image" content="https://ssg.samseen.dev/og-thumbnail.png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="VanillaSSG Emblem">
+
+  <!-- Twitter Compact Card (Side-by-Side Thumbnail) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Landing Page Styles · VanillaSSG">
+  <meta name="twitter:description" content="Explore 9 responsive landing page archetypes built with VanillaSSG, from technical specs and game showcases to magazines, directories, cozy pastel, and playful themes.">
+  <meta name="twitter:image" content="https://ssg.samseen.dev/og-thumbnail.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>(function(){var b={paper:'#f4f3ef',expressive:'#eef4f2',graphite:'#111518'},c={paper:'light',expressive:'light',graphite:'dark'},t='paper';try{var s=localStorage.getItem('app-theme');if(s&&b[s])t=s;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='graphite';}catch(e){}var r=document.documentElement;r.dataset.ui=t;r.style.backgroundColor=b[t];r.style.colorScheme=c[t];})();</script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="/src/styles/archetypes/gallery.css">
+  <link rel="canonical" href="https://ssg.samseen.dev/styles/">
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-container">
+    <a href="/" class="brand-logo" aria-label="VanillaSSG Home">
+      <svg class="logo-mark" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+      </svg>
+      <span class="logo-text">VanillaSSG</span>
+    </a>
+    <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/styles/" class="nav-link active" aria-current="page">Styles</a></li>
+        <li><a href="/items/" class="nav-link">Items</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/changelog.html" class="nav-link">Changelog</a></li>
+        <li><a href="https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen" class="nav-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="theme-switcher-pill" role="group" aria-label="Theme Switcher">
+        <button type="button" class="theme-swatch-btn" data-theme="paper" title="Calm Paper" aria-label="Switch to Calm Paper theme" aria-pressed="true" style="--swatch-bg: #0f766e; --swatch-accent: #ff6440;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="expressive" title="Material Expressive" aria-label="Switch to Material Expressive theme" aria-pressed="false" style="--swatch-bg: #d6ebe4; --swatch-accent: #0d9488;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="graphite" title="Dark Graphite" aria-label="Switch to Dark Graphite theme" aria-pressed="false" style="--swatch-bg: #111518; --swatch-accent: #2dd4bf;"></button>
+      </div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main class="container">
+    <section class="styles-hero">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>9 responsive archetypes + Custom</span>
+      </div>
+      <h1>Pick a landing page style that fits your project</h1>
+      <p>Every site does not need to look like a developer benchmark sheet. Each sample below shares the same zero-hydration architecture, 3-theme switcher, and responsive desktop, tablet, and mobile ergonomics.</p>
+    </section>
+
+    <section class="archetype-grid" aria-label="Landing Page Style Gallery">
+      <a href="/" class="archetype-card">
+        <div class="archetype-preview is-tech">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-wire">
+            <div class="preview-bar is-title"></div>
+            <div class="preview-bar"></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="archetype-body">
+          <div class="archetype-meta">
+            <span class="archetype-tag">Devtool / OSS</span>
+          </div>
+          <h2>Technical Spec</h2>
+          <p>Terminal scaffold snippet, 4-cell KPI ledger, numbered highlights, and benchmark comparison table.</p>
+          <span class="archetype-link">View live demo →</span>
+        </div>
+      </a>
+
+      <a href="/styles/hero-launch.html" class="archetype-card">
+        <div class="archetype-preview is-hero">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-wire">
+            <div class="preview-bar is-title"></div>
+            <div class="preview-bar is-short"></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="archetype-body">
+          <div class="archetype-meta">
+            <span class="archetype-tag">App / SaaS</span>
+          </div>
+          <h2>Big Hero Launch</h2>
+          <p>Full-width cinematic hero banner, interactive-style product preview, benefit split, FAQ accordion, and CTA band.</p>
+          <span class="archetype-link">View live demo →</span>
+        </div>
+      </a>
+
+      <a href="/styles/magazine.html" class="archetype-card">
+        <div class="archetype-preview is-magazine">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-wire">
+            <div class="preview-bar is-title"></div>
+            <div class="preview-bar"></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="archetype-body">
+          <div class="archetype-meta">
+            <span class="archetype-tag">Editorial / Blog</span>
+          </div>
+          <h2>Editorial Magazine</h2>
+          <p>Serif masthead, asymmetric cover story with side rail, 3-column reading feed, and newsletter strip.</p>
+          <span class="archetype-link">View live demo →</span>
+        </div>
+      </a>
+
+      <a href="/styles/directory.html" class="archetype-card">
+        <div class="archetype-preview is-directory">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-wire">
+            <div class="preview-bar"></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="archetype-body">
+          <div class="archetype-meta">
+            <span class="archetype-tag">Catalog / Hub</span>
+          </div>
+          <h2>Web Directory</h2>
+          <p>Instant client-side search, category filter pills, scannable resource cards, and friendly empty state.</p>
+          <span class="archetype-link">View live demo →</span>
+        </div>
+      </a>
+
+      <a href="/styles/cozy-pastel.html" class="archetype-card">
+        <div class="archetype-preview is-cozy">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-wire">
+            <div class="preview-bar is-title"></div>
+            <div class="preview-bar is-short"></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="archetype-body">
+          <div class="archetype-meta">
+            <span class="archetype-tag">Anime / Lifestyle</span>
+          </div>
+          <h2>Cozy Pastel</h2>
+          <p>Warm cream, blush, sage, and lavender surfaces with soft rounded geometry and calm editorial storytelling.</p>
+          <span class="archetype-link">View live demo →</span>
+        </div>
+      </a>
+
+      <a href="/styles/playful.html" class="archetype-card">
+        <div class="archetype-preview is-playful">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-wire">
+            <div class="preview-bar is-title"></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="archetype-body">
+          <div class="archetype-meta">
+            <span class="archetype-tag">Kids / Games</span>
+          </div>
+          <h2>Playful &amp; Tactile</h2>
+          <p>Sticker badges, chunky pressable buttons, bright color tiles, and cheerful card rhythm for games and family apps.</p>
+          <span class="archetype-link">View live demo →</span>
+        </div>
+      </a>
+
+      <a href="/styles/studio.html" class="archetype-card">
+        <div class="archetype-preview is-studio">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-wire">
+            <div class="preview-bar is-title"></div>
+            <div class="preview-bar"></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="archetype-body">
+          <div class="archetype-meta">
+            <span class="archetype-tag">Portfolio / Agency</span>
+          </div>
+          <h2>Visual Studio</h2>
+          <p>Oversized display typography, asymmetric 12-column project grid, and concise capability rows.</p>
+          <span class="archetype-link">View live demo →</span>
+        </div>
+      </a>
+
+      <a href="/styles/showcase.html" class="archetype-card">
+        <div class="archetype-preview is-showcase">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-wire">
+            <div class="preview-bar is-title"></div>
+            <div class="preview-bar is-short"></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="archetype-body">
+          <div class="archetype-meta">
+            <span class="archetype-tag">Game / Software</span>
+          </div>
+          <h2>Game &amp; App Showcase</h2>
+          <p>Dark key-art hero, big Play Online and Download CTAs, store link badges, trailer frame, and compatibility specs.</p>
+          <span class="archetype-link">View live demo →</span>
+        </div>
+      </a>
+
+      <a href="/styles/service.html" class="archetype-card">
+        <div class="archetype-preview is-service">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-wire">
+            <div class="preview-bar is-title"></div>
+            <div class="preview-bar is-short"></div>
+            <div class="preview-blocks"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="archetype-body">
+          <div class="archetype-meta">
+            <span class="archetype-tag">Local / Booking</span>
+          </div>
+          <h2>Service &amp; Booking</h2>
+          <p>Trust-focused hero with hours card, 3-step booking flow, clear pricing menu, and customer quotes.</p>
+          <span class="archetype-link">View live demo →</span>
+        </div>
+      </a>
+    </section>
+
+    <section class="styles-tip">
+      <h2>Need a completely custom direction?</h2>
+      <p>Each archetype lives in its own modular stylesheet under <code>src/styles/archetypes/</code> so your production site only ships the CSS for the style you pick. When using the <code>vanilla-ssg-samseen</code> skill, it auto-detects your project type, recommends the best match, and offers a Custom option to craft a brand new layout from scratch.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <svg class="logo-mark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+        </svg>
+        <span>VanillaSSG</span>
+      </div>
+      <p class="footer-tagline">Zero-hydration static site architecture.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer Navigation">
+      <a href="/">Home</a>
+      <a href="/styles/">Styles</a>
+      <a href="/items/">Items</a>
+      <a href="/ui-ux-playbook.html">UI/UX Playbook</a>
+      <a href="/about.html">About</a>
+      <a href="/changelog.html">Changelog</a>
+      <a href="https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-credit">
+      <span>&copy; 2026 VanillaSSG Starter. Made with</span>
+      <svg class="heart-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-label="love">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+      </svg>
+      <span>by <a href="https://buymeacoffee.com/samseen" target="_blank" rel="noopener noreferrer">SamSeen</a>.</span>
+    </p>
+    <div class="footer-legal">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen/issues" target="_blank" rel="noopener noreferrer">Contact ↗</a>
+    </div>
+  </div>
+</footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

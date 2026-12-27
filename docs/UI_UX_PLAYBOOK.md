@@ -73,3 +73,12 @@ All visual tokens live in `src/styles/tokens.css` and switch cleanly via `docume
 - [ ] At least `4.5:1` contrast verified across `paper`, `expressive`, and `graphite`
 - [ ] Frosted sticky header includes both `backdrop-filter` and `-webkit-backdrop-filter`
 - [ ] Every CSS and JS file strictly under `200` lines
+
+---
+
+## 6. Landing Page Archetypes, Assets & Clean Scaffolding
+
+- **9 Modular Archetypes (`/styles/`):** Pick from Technical Spec (`/`), Big Hero Launch, Editorial Magazine, Web Directory, Cozy Pastel, Playful & Tactile, Visual Studio, Game & App Showcase, and Service & Booking, or build a Custom layout. Each archetype loads its own isolated stylesheet under `src/styles/archetypes/` so `main.css` remains under `24 KB`.
+- **ZenIMG Visual Assets:** Generate theme-matched hero banners, diagrams, infographics, and OpenGraph PNGs from the public [ZenIMG](https://github.com/SamSeenX/ZenIMG) repo using `--from-css src/styles/tokens.css`. Place final PNGs in `src/assets/images/` so `scripts/optimize-images.js` outputs responsive AVIF/WebP/JPEG variants.
+- **Dual Light/Dark Hero Swap:** `index.html` pairs `hero-architecture.png` (`paper` / `expressive`) with lazy-loaded `hero-architecture-dark.png` (`graphite`) for crisp contrast across all themes.
+- **Clean-First Downstream Sites:** Run `npm run clean:demo` after cloning to remove `ui-ux-playbook.html`, `changelog.html`, `styles/`, and demo articles, and reset `nav.js` and `footer.js` to clean starter links.

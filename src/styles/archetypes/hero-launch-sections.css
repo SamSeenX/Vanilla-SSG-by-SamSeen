@@ -1,0 +1,156 @@
+/* Archetype: Big Hero Launch — Story, Bento, Quotes, FAQ & CTA */
+.hl-sec-head {
+  max-width: 620px;
+  margin-bottom: 1.5rem;
+}
+
+.hl-sec-head h2 {
+  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin-top: 0.75rem;
+  color: var(--color-ink);
+}
+
+.hl-sec-head p {
+  color: var(--color-muted);
+  margin-top: 0.6rem;
+}
+
+.hl-story-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; margin-bottom: 3.75rem;
+}
+.hl-story-card {
+  background: var(--color-surface); border: var(--card-border); border-radius: 20px;
+  box-shadow: var(--card-shadow); padding: 1.5rem; display: grid; gap: 0.55rem; align-content: start;
+}
+.hl-step-tag {
+  font-size: 0.78rem; font-weight: 700; color: var(--color-accent-soft-ink);
+  background: var(--color-accent-soft); padding: 0.25rem 0.65rem; border-radius: 999px; width: fit-content;
+}
+.hl-story-card h3 { font-size: 1.15rem; color: var(--color-ink); }
+.hl-story-card p { font-size: 0.92rem; color: var(--color-muted); }
+
+/* Asymmetric Bento Grid */
+.hl-bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 1.15rem; margin-bottom: 3.75rem; }
+.hl-bento-card {
+  grid-column: span 5; background: var(--color-surface); border: var(--card-border);
+  border-radius: 22px; box-shadow: var(--card-shadow); padding: 1.65rem;
+  display: flex; flex-direction: column; gap: 0.6rem;
+}
+.hl-bento-card.is-wide { grid-column: span 7; background: var(--color-surface-alt); }
+.hl-icon-box {
+  width: 40px; height: 40px; border-radius: 12px; background: var(--color-accent-soft);
+  color: var(--color-accent-soft-ink); display: inline-flex; align-items: center;
+  justify-content: center; margin-bottom: 0.35rem;
+}
+.hl-bento-card h3 { font-size: 1.18rem; color: var(--color-ink); }
+.hl-bento-card p { font-size: 0.93rem; color: var(--color-muted); }
+
+/* Voices / Quotes */
+.hl-voices {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.15rem;
+  margin-bottom: 3.75rem;
+}
+
+.hl-voice {
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: 20px;
+  box-shadow: var(--card-shadow);
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.hl-voice p {
+  font-size: 0.94rem;
+  color: var(--color-ink);
+}
+
+.hl-author {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.84rem;
+  color: var(--color-muted);
+}
+
+.hl-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: var(--color-accent-2-soft);
+  color: var(--color-accent-2-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.78rem;
+}
+
+/* FAQ & Final CTA */
+.hl-faq {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 3.75rem;
+}
+
+.hl-faq details {
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+  padding: 1.1rem 1.35rem;
+}
+
+.hl-faq summary {
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--color-ink);
+}
+
+.hl-faq p {
+  margin-top: 0.6rem;
+  color: var(--color-muted);
+}
+
+.hl-cta-band {
+  background: linear-gradient(135deg, var(--color-surface-alt) 0%, var(--color-accent-soft) 100%);
+  border-radius: 26px;
+  padding: clamp(2.25rem, 5vw, 3.5rem) 1.5rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hl-cta-band h2 {
+  font-size: clamp(1.65rem, 3.4vw, 2.4rem);
+  letter-spacing: -0.025em;
+}
+
+.hl-cta-band p {
+  color: var(--color-muted);
+  margin: 0.75rem auto 1.5rem;
+  max-width: 50ch;
+}
+
+.hl-platforms {
+  margin-top: 1rem;
+  font-size: 0.84rem;
+  color: var(--color-muted);
+}
+
+@media (max-width: 860px) {
+  .hl-story-grid,
+  .hl-voices {
+    grid-template-columns: 1fr;
+  }
+  .hl-bento-card,
+  .hl-bento-card.is-wide {
+    grid-column: span 12;
+  }
+}

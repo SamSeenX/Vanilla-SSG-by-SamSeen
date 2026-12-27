@@ -1,0 +1,185 @@
+/* Landing Styles Gallery Hub (/styles/) */
+.styles-hero {
+  padding: clamp(3rem, 7vw, 5.5rem) 0 clamp(2rem, 4vw, 3rem);
+  max-width: 760px;
+}
+
+.styles-hero h1 {
+  font-size: clamp(2.1rem, 4.8vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin-top: 1rem;
+  color: var(--color-ink);
+}
+
+.styles-hero p {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  color: var(--color-muted);
+  margin-top: 1rem;
+  max-width: 62ch;
+}
+
+.archetype-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 3.5rem;
+}
+
+.archetype-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  color: inherit;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.archetype-card:hover {
+  transform: translateY(-3px);
+  color: inherit;
+}
+
+.archetype-preview {
+  height: 152px;
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.preview-dots {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.preview-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.25;
+}
+
+.preview-wire {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.preview-bar {
+  height: 10px;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.2;
+  width: 68%;
+}
+
+.preview-bar.is-title {
+  height: 18px;
+  width: 82%;
+  opacity: 0.85;
+}
+
+.preview-bar.is-short {
+  width: 44%;
+}
+
+.preview-blocks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+  margin-top: 0.35rem;
+}
+
+.preview-blocks span {
+  height: 30px;
+  border-radius: 8px;
+  background: currentColor;
+  opacity: 0.14;
+}
+
+/* Preview color signatures */
+.is-tech { background: #eef2f5; color: #0f766e; }
+.is-hero { background: #0f172a; color: #5eead4; }
+.is-magazine { background: #f8f4ed; color: #2b241d; }
+.is-directory { background: #eef2ff; color: #3730a3; }
+.is-cozy { background: #fdf2f8; color: #be4d7c; }
+.is-playful { background: #fef3c7; color: #c2410c; }
+.is-studio { background: #e8e8e4; color: #18181b; }
+.is-service { background: #ecfdf5; color: #065f46; }
+.is-showcase { background: #141922; color: #fb923c; }
+
+:root[data-ui='graphite'] .is-tech { background: #1e293b; color: #5eead4; }
+:root[data-ui='graphite'] .is-magazine { background: #29221d; color: #fde68a; }
+:root[data-ui='graphite'] .is-directory { background: #1e1b4b; color: #a5b4fc; }
+:root[data-ui='graphite'] .is-cozy { background: #3b1d2e; color: #f9a8d4; }
+:root[data-ui='graphite'] .is-playful { background: #3b2414; color: #fdba74; }
+:root[data-ui='graphite'] .is-studio { background: #27272a; color: #f4f4f5; }
+:root[data-ui='graphite'] .is-service { background: #062f26; color: #6ee7b7; }
+:root[data-ui='graphite'] .is-showcase { background: #0c1017; color: #fdba74; }
+
+.archetype-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex: 1;
+}
+
+.archetype-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.archetype-tag {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-accent-soft-ink);
+  background: var(--color-accent-soft);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.archetype-body h2 {
+  font-size: 1.15rem;
+  color: var(--color-ink);
+}
+
+.archetype-body p {
+  font-size: 0.92rem;
+  color: var(--color-muted);
+  flex: 1;
+}
+
+.archetype-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  margin-top: 0.35rem;
+}
+
+.styles-tip {
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  margin-bottom: 3rem;
+}
+
+.styles-tip h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.styles-tip p {
+  color: var(--color-muted);
+  max-width: 70ch;
+}

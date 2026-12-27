@@ -71,6 +71,28 @@ Why choose VanillaSSG over heavy JavaScript frameworks for content sites:
 
 ---
 
+## 🎨 Landing Page Archetypes (`/styles/`)
+
+VanillaSSG ships with **9 responsive landing page archetypes** so new projects never default to a generic developer benchmark sheet:
+
+| Style | Route | Best For |
+| :--- | :--- | :--- |
+| **Technical Spec** | `/` | Devtools, CLI, OSS, benchmarks |
+| **Big Hero Launch** | `/styles/hero-launch.html` | SaaS, mobile apps, product launches |
+| **Game & App Showcase** | `/styles/showcase.html` | Indie/PC/mobile games, desktop apps, software with Play Online/Download/Store CTAs |
+| **Editorial Magazine** | `/styles/magazine.html` | Blogs, publications, essays, journals |
+| **Web Directory** | `/styles/directory.html` | Tool catalogs, curated lists, resource hubs (live search & filter) |
+| **Cozy Pastel** | `/styles/cozy-pastel.html` | Anime, stationery, calm lifestyle, indie art |
+| **Playful & Tactile** | `/styles/playful.html` | Kids apps, family games, cheerful projects |
+| **Visual Studio** | `/styles/studio.html` | Portfolios, agencies, creative showcases |
+| **Service & Booking** | `/styles/service.html` | Local businesses, cafes, workshops, clinics |
+
+- **Clean-First Scaffolding:** Run `npm run clean:demo` after cloning to strip `ui-ux-playbook.html`, `changelog.html`, `styles/`, and demo articles, and reset `nav.js` and `footer.js` to minimal starter links.
+- **Visual Assets (ZenIMG):** Generate crisp PNG hero graphics, infographics, diagrams, and OG images with [`SamSeenX/ZenIMG`](https://github.com/SamSeenX/ZenIMG) using `--from-css src/styles/tokens.css`, then let `scripts/optimize-images.js` build responsive AVIF/WebP/JPEG variants.
+- **Dual Light/Dark Hero:** `index.html` ships matched Calm Paper Studio (`paper` / `expressive`) and Dark Graphite Studio (`graphite`) hero graphics.
+
+---
+
 ## 🏗 Architecture Pipeline
 
 ```text
