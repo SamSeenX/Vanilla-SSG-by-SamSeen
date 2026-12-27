@@ -96,9 +96,15 @@
       <h1>Changelog</h1>
 <p>All notable changes to VanillaSSG are documented in this file.<br>The format is based on <a href="https://keepachangelog.com/en/1.1.0/">Keep a Changelog</a>, and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semantic Versioning</a>.</p>
 <p>---</p>
+<h2>[1.4.2] - 2026-12-27</h2>
+<h3>Added</h3>
+<ul><li><strong>Dedicated <code>/ai</code> Agent Endpoint</strong>: Added minimal <code>ai/index.html</code> containing the complete AI coding agent & vibe coding prompt (repo URL, <code>npm run clean:demo</code>, 9 archetypes + Custom, ZenIMG, <a href="/items/item-one/" class="cross-ref-link" title="Explore Lighthouse 100/100 Metrics">Lighthouse</a> 100/100 rules, and upstream update check), indexed in <code>sitemap.xml</code> (20 URLs total).</li><li><strong>Dev CLI | Vibe Prompt Toggle</strong>: Added a segmented pill toggle above the copy card on <code>index.html</code> so developers copy <code>npx degit</code> and vibe coders copy <code>use ssg.samseen.dev/ai to vibe code me an awesome landing page</code>.</li></ul>
+<h3>Changed</h3>
+<ul><li><strong>Updated <code>README.md</code> Quick Prompt & <code>public/llms.txt</code></strong>: Synced both with all <code>v1.4.x</code> standards, <code>/ai/</code>, <code>/styles/</code>, <code>SamSeenX/ZenIMG</code>, and <code>ard.json</code> guidelines.</li></ul>
+<p>---</p>
 <h2>[1.4.1] - 2026-12-27</h2>
 <h3>Fixed</h3>
-<ul><li><strong>ARD Manifest Media Type</strong>: Updated <code>public/.well-known/ard.json</code> <code>text/markdown</code> entry to include <code>profile="urn:air:agent-skills"</code> to satisfy <a href="/items/item-one/" class="cross-ref-link" title="Explore Lighthouse 100/100 Metrics">Lighthouse</a> 13 CLI validation (Agentic Browsing 100/100).</li><li><strong>Upstream Update Checker Fallback</strong>: Updated <code>scripts/check-updates.js</code> to fall back to <code>raw.githubusercontent.com/SamSeenX/Vanilla-SSG-by-SamSeen/main/package.json</code> when no formal GitHub Release exists, and print the upstream <code>CHANGELOG.md</code> URL when a newer version is available.</li><li><strong>Git Hygiene Safeguard</strong>: Added <code><em>.report.html</code>, <code></em>.report.json</code>, and <code>temp/</code> to <code>.gitignore</code> so Lighthouse reports and draft ZenIMG SVGs are never committed accidentally.</li></ul>
+<ul><li><strong>ARD Manifest Media Type</strong>: Updated <code>public/.well-known/ard.json</code> <code>text/markdown</code> entry to include <code>profile="urn:air:agent-skills"</code> to satisfy Lighthouse 13 CLI validation (Agentic Browsing 100/100).</li><li><strong>Upstream Update Checker Fallback</strong>: Updated <code>scripts/check-updates.js</code> to fall back to <code>raw.githubusercontent.com/SamSeenX/Vanilla-SSG-by-SamSeen/main/package.json</code> when no formal GitHub Release exists, and print the upstream <code>CHANGELOG.md</code> URL when a newer version is available.</li><li><strong>Git Hygiene Safeguard</strong>: Added <code><em>.report.html</code>, <code></em>.report.json</code>, and <code>temp/</code> to <code>.gitignore</code> so Lighthouse reports and draft ZenIMG SVGs are never committed accidentally.</li></ul>
 <p>---</p>
 <h2>[1.4.0] - 2026-12-27</h2>
 <h3>Added</h3>

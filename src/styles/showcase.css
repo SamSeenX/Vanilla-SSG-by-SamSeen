@@ -1,4 +1,16 @@
 /* Showcase Components: Tonal CLI Pill, Hero Preview Tray, Spec Ledger & Benchmark Table */
+.cmd-mode-toggle {
+  display: inline-flex; gap: 0.25rem; padding: 0.25rem; margin: 0 auto 0.65rem;
+  background-color: var(--color-surface-alt); border-radius: 999px;
+}
+.cmd-mode-btn {
+  min-height: 32px; padding: 0.25rem 0.9rem; border: none; border-radius: 999px;
+  background: transparent; color: var(--color-muted); font-size: 0.82rem; font-weight: 600;
+  cursor: pointer; transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+.cmd-mode-btn.is-active {
+  background-color: var(--color-surface); color: var(--color-ink); box-shadow: var(--card-shadow);
+}
 
 .terminal-card {
   max-width: 620px;

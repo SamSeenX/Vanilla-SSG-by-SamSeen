@@ -6,7 +6,7 @@ import { smartAssetInlinerPlugin } from './scripts/vite-inliner.js';
 
 function getHtmlInputs() {
   const inputs = {};
-  const scanDirs = ['', 'pages', 'items', 'styles'];
+  const scanDirs = ['', 'pages', 'items', 'styles', 'ai'];
 
   scanDirs.forEach((dir) => {
     const fullDir = resolve(__dirname, dir);

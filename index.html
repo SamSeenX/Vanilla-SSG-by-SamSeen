@@ -110,9 +110,14 @@
         </a>
       </div>
 
+      <div class="cmd-mode-toggle" role="group" aria-label="Copy mode">
+        <button type="button" class="cmd-mode-btn is-active" data-symbol="$" data-text="npx degit SamSeenX/Vanilla-SSG-by-SamSeen my-site" aria-pressed="true">Dev CLI</button>
+        <button type="button" class="cmd-mode-btn" data-symbol=">" data-text="use ssg.samseen.dev/ai to vibe code me an awesome landing page" aria-pressed="false">Vibe Prompt</button>
+      </div>
+
       <div class="terminal-card">
         <div class="terminal-code">
-          <span class="terminal-prompt-symbol">$</span><span id="copy-cmd-text">npx degit SamSeenX/Vanilla-SSG-by-SamSeen my-site</span>
+          <span id="copy-cmd-symbol" class="terminal-prompt-symbol">$</span><span id="copy-cmd-text">npx degit SamSeenX/Vanilla-SSG-by-SamSeen my-site</span>
         </div>
         <button id="copy-cmd-btn" class="copy-btn" type="button" aria-label="Copy scaffold command">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">

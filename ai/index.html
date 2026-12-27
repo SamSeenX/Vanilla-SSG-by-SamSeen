@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VanillaSSG Agent Instructions (/ai)</title>
+  <meta name="description" content="Complete copy-paste prompt and build rules for AI coding agents and vibe coders using VanillaSSG (github.com/SamSeenX/Vanilla-SSG-by-SamSeen).">
+    <!-- Search Engine Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <!-- Canonical & OpenGraph -->
+  <meta property="og:site_name" content="VanillaSSG">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VanillaSSG Agent Instructions (/ai)">
+  <meta property="og:description" content="Complete copy-paste prompt and build rules for AI coding agents and vibe coders using VanillaSSG (github.com/SamSeenX/Vanilla-SSG-by-SamSeen).">
+  <meta property="og:url" content="https://ssg.samseen.dev/ai/">
+  <meta property="og:image" content="https://ssg.samseen.dev/og-thumbnail.png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="VanillaSSG Emblem">
+
+  <!-- Twitter Compact Card (Side-by-Side Thumbnail) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="VanillaSSG Agent Instructions (/ai)">
+  <meta name="twitter:description" content="Complete copy-paste prompt and build rules for AI coding agents and vibe coders using VanillaSSG (github.com/SamSeenX/Vanilla-SSG-by-SamSeen).">
+  <meta name="twitter:image" content="https://ssg.samseen.dev/og-thumbnail.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>(function(){var b={paper:'#f4f3ef',expressive:'#eef4f2',graphite:'#111518'},c={paper:'light',expressive:'light',graphite:'dark'},t='paper';try{var s=localStorage.getItem('app-theme');if(s&&b[s])t=s;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='graphite';}catch(e){}var r=document.documentElement;r.dataset.ui=t;r.style.backgroundColor=b[t];r.style.colorScheme=c[t];})();</script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="canonical" href="https://ssg.samseen.dev/ai/">
+</head>
+<body>
+  <main class="container" style="max-width:820px;padding:clamp(2rem,5vw,3.5rem) 1.25rem;">
+    <article class="prose">
+      <h1>VanillaSSG Agent &amp; Vibe Coding Prompt</h1>
+      <p>Use this exact template to build a fast, zero-hydration static website with Vite 6 and pure Vanilla JS/CSS. Full source repository: <a href="https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen">https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen</a></p>
+
+      <pre><code>You are building a website with VanillaSSG (v1.4.1), a zero-hydration static site generator powered by Vite 6 and pure Vanilla JavaScript/CSS.
+
+Repository: https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen
+Scaffold: npx degit SamSeenX/Vanilla-SSG-by-SamSeen &lt;target-dir&gt; (or git clone --depth 1)
+Live Style Gallery: https://ssg.samseen.dev/styles/
+Visual Asset Generator (ZenIMG): https://github.com/SamSeenX/ZenIMG
+
+Mandatory Rules:
+1. Strict 200-Line Limit: Keep every .js and .css source file strictly under 200 lines. Keep code modular, decoupled, and single-purpose.
+2. Clean-First (Zero Template Leakage): Immediately run `npm run clean:demo` to remove template-only demo pages (`ui-ux-playbook.html`, `changelog.html`, `styles/`, `content/items/item-*.md`) and reset `src/core/templates/nav.js` and `footer.js`. Only create subpages relevant to the user's actual website.
+3. Landing Page Style Selection: Do NOT clone the default technical/benchmark `index.html` for every site. Auto-detect the best match from the 9 archetypes below, recommend one with a 1-line rationale, and let the user confirm or pick Custom before editing `index.html`:
+   - Technical Spec (/) - Devtools, CLI, OSS, benchmarks
+   - Big Hero Launch (/styles/hero-launch.html) - SaaS, mobile apps, product launches
+   - Game &amp; App Showcase (/styles/showcase.html) - Indie/PC/mobile games, desktop apps, software with Play Online / Download / Store CTAs
+   - Editorial Magazine (/styles/magazine.html) - Blogs, publications, essays, journals
+   - Web Directory (/styles/directory.html) - Tool catalogs, curated lists, resource hubs (live search &amp; filter)
+   - Cozy Pastel (/styles/cozy-pastel.html) - Anime, stationery, calm lifestyle, indie art
+   - Playful &amp; Tactile (/styles/playful.html) - Kids apps, family games, cheerful projects
+   - Visual Studio (/styles/studio.html) - Portfolios, agencies, creative showcases
+   - Service &amp; Booking (/styles/service.html) - Local businesses, cafes, workshops, clinics
+   - Custom - Ask 2-3 brief questions (mood, hero layout, palette) and build a fresh layout using shared tokens.css
+4. Design System &amp; Playbook: Follow `docs/UI_UX_PLAYBOOK.md` and `src/styles/tokens.css` (`paper`, `expressive`, `graphite` data-ui themes). Never use native `alert()`/`confirm()`/`prompt()` or unstyled OS checkboxes/selects/radios. Use tonal depth and frosted sticky headers instead of 1px wireframe boxes.
+5. Visual Assets (ZenIMG): Fetch the latest `https://github.com/SamSeenX/ZenIMG` (never hardcode local paths) to generate crisp PNG hero banners, diagrams, infographics, and OpenGraph thumbnails using `--from-css src/styles/tokens.css`. Place final PNGs in `src/assets/images/` so `scripts/optimize-images.js` builds 480w/768w/1200w AVIF, WebP, and JPEG variants. Keep draft SVGs inside `./temp/` and remove `./temp/` after finalizing.
+6. Layout &amp; Content: Update shared chrome only in `src/core/templates/` (`header.js`, `nav.js`, `footer.js`, `seo.js`, `schema.js`). Publish Markdown articles inside `content/items/&lt;slug&gt;.md` to generate pretty routes, schemas, and vector OG cards.
+7. SEO &amp; 100/100 Lighthouse Verification:
+   - Never add `noindex` except on `404.html`. Keep `profile="urn:air:agent-skills"` on `text/markdown` in `public/.well-known/ard.json`.
+   - Pre-deploy: Run `npm run build` and verify zero `[Lighthouse Guard]` warnings (`CSS &lt;= 24 KB`, `JS &lt;= 5 KB` inlined via `scripts/vite-inliner.js`). Run `npx lighthouse http://localhost:4173 --only-categories=performance,accessibility,best-practices,seo` against `npx vite preview --port 4173` when verifying locally.
+   - Post-deploy: Once a live URL exists, verify mobile and desktop PageSpeed scores (target 100/100 across all categories) and fix any failing audits before declaring done.
+8. Upstream Update Check: On existing VanillaSSG sites, compare local `package.json` version against `https://raw.githubusercontent.com/SamSeenX/Vanilla-SSG-by-SamSeen/main/package.json`, summarize new entries from `https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen/blob/main/CHANGELOG.md`, and ask before applying upgrades.</code></pre>
+
+      <p style="margin-top:1.5rem;font-size:0.9rem;"><a href="/">← Back to VanillaSSG home</a> · <a href="/styles/">Browse 9 landing styles</a> · <a href="/llms.txt">View llms.txt</a></p>
+    </article>
+  </main>
+</body>
+</html>
