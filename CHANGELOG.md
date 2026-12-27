@@ -5,6 +5,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [1.4.2] - 2026-12-27
+
+### Added
+- **Dedicated `/ai` Agent Endpoint**: Added minimal `ai/index.html` containing the complete AI coding agent & vibe coding prompt (repo URL, `npm run clean:demo`, 9 archetypes + Custom, ZenIMG, Lighthouse 100/100 rules, and upstream update check), indexed in `sitemap.xml` (20 URLs total).
+- **Dev CLI | Vibe Prompt Toggle**: Added a segmented pill toggle above the copy card on `index.html` so developers copy `npx degit` and vibe coders copy `use ssg.samseen.dev/ai to vibe code me an awesome landing page`.
+
+### Changed
+- **Updated `README.md` Quick Prompt & `public/llms.txt`**: Synced both with all `v1.4.x` standards, `/ai/`, `/styles/`, `SamSeenX/ZenIMG`, and `ard.json` guidelines.
+
+---
+
 ## [1.4.1] - 2026-12-27
 
 ### Fixed

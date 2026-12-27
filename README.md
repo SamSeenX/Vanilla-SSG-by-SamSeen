@@ -30,14 +30,17 @@ Modern web publishing has drifted into unnecessary framework bloat. Shipping hun
 > Copy and paste this single instruction block directly into Cursor, Claude, Antigravity, or ChatGPT to work on or extend this project:
 >
 > ```text
-> You are working on VanillaSSG, a high-performance, zero-hydration static site generator built with Vite and vanilla JavaScript.
+> You are working on VanillaSSG (v1.4.1), a zero-hydration static site generator built with Vite 6 and vanilla JavaScript.
 >
 > Mandatory Rules:
-> 1. Strict 200-Line Limit: Every source file (.js, .css, .html) must strictly stay under 200 lines. Keep code modular, decoupled, and single-purpose.
-> 2. Layout Sub-Templates: All layout components live in `src/core/templates/` (`nav.js`, `header.js`, `footer.js`, `seo.js`, `schema.js`). Always update them there rather than hardcoding markup in static HTML.
-> 3. Content Publishing: Add articles as Markdown files with YAML frontmatter inside `content/items/<slug>.md`. The build script automatically computes word counts, reading times, JSON-LD schemas, and generates clean pretty routes (`/items/<slug>/index.html`).
-> 4. SEO Directives: Never add `noindex` except to `404.html`. Sitemaps use real file modification dates (mtime). Dynamic vector OG cards are auto-generated to `public/og/<slug>.svg`.
-> 5. Commands: Run `npm run dev` for local development and `npm run build` for complete multi-page generation and asset bundling.
+> 1. Strict 200-Line Limit: Keep every .js and .css source file strictly under 200 lines. Keep code modular, decoupled, and single-purpose.
+> 2. Clean-First (Zero Template Leakage): For any new site, run `npm run clean:demo` first to remove template-only pages (`ui-ux-playbook.html`, `changelog.html`, `styles/`, `item-*.md`) and reset `nav.js` and `footer.js`. Only create subpages relevant to the user's actual site.
+> 3. Landing Page Style Selection: Never default to the technical benchmark `index.html`. Pick the best match from the 9 archetypes in `/styles/` (or build Custom) using isolated CSS under `src/styles/archetypes/`.
+> 4. Design System & Playbook: Follow `docs/UI_UX_PLAYBOOK.md` and `src/styles/tokens.css` (`paper`, `expressive`, `graphite`). Never use native `alert()`/`confirm()`/`prompt()` or unstyled OS form controls.
+> 5. Visual Assets (ZenIMG): Fetch `https://github.com/SamSeenX/ZenIMG` to generate hero banners, diagrams, infographics, and OG PNGs with `--from-css src/styles/tokens.css`. Place final PNGs in `src/assets/images/` so `scripts/optimize-images.js` outputs responsive AVIF/WebP/JPEG variants. Keep drafts in `./temp/` and clean up after finalizing.
+> 6. Layout & Content: Update shared chrome only in `src/core/templates/` (`nav.js`, `header.js`, `footer.js`, `seo.js`, `schema.js`). Publish Markdown articles inside `content/items/<slug>.md` to generate pretty routes, schemas, and vector OG cards.
+> 7. SEO & 100/100 Lighthouse Verification: Never add `noindex` except on `404.html`. Keep CSS <= 24 KB and JS <= 5 KB for `scripts/vite-inliner.js`, preserve `profile="urn:air:agent-skills"` on `text/markdown` in `public/.well-known/ard.json`, run `npm run build` + `npx lighthouse` pre-deploy, and verify live PageSpeed scores (mobile + desktop) post-deploy.
+> 8. Upstream Update Check: On existing sites, compare local `package.json` against `https://raw.githubusercontent.com/SamSeenX/Vanilla-SSG-by-SamSeen/main/package.json` and review upstream `CHANGELOG.md` before offering upgrades.
 > ```
 
 ---

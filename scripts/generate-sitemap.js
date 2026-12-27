@@ -94,6 +94,18 @@ function findHtmlPages() {
     });
   }
 
+  // Scan ai endpoint for AI coding agent prompt route
+  const aiIndexPath = resolve(ROOT_DIR, 'ai', 'index.html');
+  if (fs.existsSync(aiIndexPath)) {
+    const stat = fs.statSync(aiIndexPath);
+    pages.push({
+      loc: `${BASE_URL}/ai/`,
+      lastmod: stat.mtime.toISOString().split('T')[0],
+      changefreq: 'weekly',
+      priority: '0.8'
+    });
+  }
+
   return pages;
 }
 

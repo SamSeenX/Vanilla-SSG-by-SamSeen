@@ -25,7 +25,21 @@ function initMobileMenu() {
 function initCopyButtons() {
   const copyBtn = document.getElementById('copy-cmd-btn');
   const codeEl = document.getElementById('copy-cmd-text');
+  const symbolEl = document.getElementById('copy-cmd-symbol');
+  const modeBtns = Array.from(document.querySelectorAll('.cmd-mode-btn'));
   if (!copyBtn || !codeEl) return;
+
+  modeBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      modeBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      if (symbolEl) symbolEl.textContent = btn.dataset.symbol || '$';
+      codeEl.textContent = btn.dataset.text || '';
+    });
+  });
 
   copyBtn.addEventListener('click', async () => {
     const text = codeEl.innerText.trim();

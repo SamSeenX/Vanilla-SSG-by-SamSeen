@@ -1,6 +1,15 @@
 # VanillaSSG
 
-> High-performance, zero-hydration static site architecture built with pure HTML, Vanilla JavaScript, and Vite. Designed for 100/100 Lighthouse performance, sub-200-line modularity, and $0 edge hosting on Cloudflare Pages.
+> High-performance, zero-hydration static site generator built with pure HTML, Vanilla JavaScript, and Vite 6. Designed for 100/100 Lighthouse performance, sub-200-line `.js`/`.css` modularity, 9 responsive landing page archetypes, and $0 edge hosting on Cloudflare Pages.
+
+## AI Agent & Vibe Coding Instructions
+- [Complete Agent Prompt (/ai)](https://ssg.samseen.dev/ai/): Clean, focused instructions for AI coding agents and vibe coders (repo URL, `npm run clean:demo`, 9 archetypes, ZenIMG workflow, and Lighthouse 100/100 verification)
+- [GitHub Repository](https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen): Template source code, releases, and changelog
+- [ZenIMG Asset Generator](https://github.com/SamSeenX/ZenIMG): SVG-to-PNG generator for hero graphics, diagrams, infographics, and OpenGraph images
+
+## Landing Page Archetypes & Design System
+- [Style Gallery (/styles/)](https://ssg.samseen.dev/styles/): 9 responsive archetypes (Technical Spec, Big Hero Launch, Game & App Showcase, Editorial Magazine, Web Directory, Cozy Pastel, Playful & Tactile, Visual Studio, Service & Booking) plus Custom
+- [UI/UX & Theming Playbook](https://ssg.samseen.dev/ui-ux-playbook.html): 3-style `data-ui` design tokens (`paper`, `expressive`, `graphite`), tonal depth, and Do's/Don'ts
 
 ## Core Documentation & Resources
 - [Architecture Blueprint](https://ssg.samseen.dev/items/item-one/): Detailed breakdown of zero-hydration static builds and performance metrics
