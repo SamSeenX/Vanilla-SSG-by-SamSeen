@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Hero Launch Style · Fieldnote Demo</title>
+  <meta name="description" content="Sample product launch landing page with an atmospheric hero stage, layered device mockup, story flow, asymmetric bento features, reader quotes, and FAQ.">
+    <!-- Search Engine Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <!-- Canonical & OpenGraph -->
+  <meta property="og:site_name" content="VanillaSSG">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Big Hero Launch Style · Fieldnote Demo">
+  <meta property="og:description" content="Sample product launch landing page with an atmospheric hero stage, layered device mockup, story flow, asymmetric bento features, reader quotes, and FAQ.">
+  <meta property="og:url" content="https://ssg.samseen.dev/styles/hero-launch.html">
+  <meta property="og:image" content="https://ssg.samseen.dev/og-thumbnail.png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="VanillaSSG Emblem">
+
+  <!-- Twitter Compact Card (Side-by-Side Thumbnail) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Big Hero Launch Style · Fieldnote Demo">
+  <meta name="twitter:description" content="Sample product launch landing page with an atmospheric hero stage, layered device mockup, story flow, asymmetric bento features, reader quotes, and FAQ.">
+  <meta name="twitter:image" content="https://ssg.samseen.dev/og-thumbnail.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>(function(){var b={paper:'#f4f3ef',expressive:'#eef4f2',graphite:'#111518'},c={paper:'light',expressive:'light',graphite:'dark'},t='paper';try{var s=localStorage.getItem('app-theme');if(s&&b[s])t=s;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='graphite';}catch(e){}var r=document.documentElement;r.dataset.ui=t;r.style.backgroundColor=b[t];r.style.colorScheme=c[t];})();</script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="/src/styles/archetypes/hero-launch.css">
+  <link rel="stylesheet" href="/src/styles/archetypes/hero-launch-sections.css">
+  <link rel="canonical" href="https://ssg.samseen.dev/styles/hero-launch.html">
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-container">
+    <a href="/" class="brand-logo" aria-label="VanillaSSG Home">
+      <svg class="logo-mark" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+      </svg>
+      <span class="logo-text">VanillaSSG</span>
+    </a>
+    <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/styles/" class="nav-link active" aria-current="page">Styles</a></li>
+        <li><a href="/items/" class="nav-link">Items</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/changelog.html" class="nav-link">Changelog</a></li>
+        <li><a href="https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen" class="nav-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="theme-switcher-pill" role="group" aria-label="Theme Switcher">
+        <button type="button" class="theme-swatch-btn" data-theme="paper" title="Calm Paper" aria-label="Switch to Calm Paper theme" aria-pressed="true" style="--swatch-bg: #0f766e; --swatch-accent: #ff6440;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="expressive" title="Material Expressive" aria-label="Switch to Material Expressive theme" aria-pressed="false" style="--swatch-bg: #d6ebe4; --swatch-accent: #0d9488;"></button>
+        <button type="button" class="theme-swatch-btn" data-theme="graphite" title="Dark Graphite" aria-label="Switch to Dark Graphite theme" aria-pressed="false" style="--swatch-bg: #111518; --swatch-accent: #2dd4bf;"></button>
+      </div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main class="container">
+    <p class="hl-breadcrumb"><a href="/styles/">← All landing styles</a> · Big Hero Launch Archetype</p>
+
+    <section class="hl-stage">
+      <div>
+        <span class="hl-pill"><span class="hl-pill-dot"></span><span>Fieldnote 2.0 · Now offline-first</span></span>
+        <h1>Speak a thought. Keep the story.</h1>
+        <p class="hl-lead">A calm voice-first travel and daily journal built for slow mornings, train rides, and places without signal. Talk for twenty seconds and revisit a crisp entry forever.</p>
+        <div class="hl-actions">
+          <a href="#download" class="hl-btn-primary">Start free on mobile</a>
+          <a href="#story" class="hl-btn-ghost">See how it works</a>
+        </div>
+        <div class="hl-trust">
+          <span>No ads or tracking</span>
+          <span>Local-first storage</span>
+          <span>Plain Markdown export</span>
+        </div>
+      </div>
+
+      <div class="hl-device-wrap" aria-label="Fieldnote mobile journal preview">
+        <div class="hl-phone">
+          <div class="hl-phone-top">
+            <span>Kyoto · Autumn</span>
+            <span>00:24 recorded</span>
+          </div>
+          <div class="hl-wave-card">
+            <div class="hl-wave-bars" aria-hidden="true">
+              <span style="height:35%"></span>
+              <span style="height:68%"></span>
+              <span style="height:95%"></span>
+              <span style="height:52%"></span>
+              <span style="height:82%"></span>
+              <span style="height:100%"></span>
+              <span style="height:64%"></span>
+              <span style="height:40%"></span>
+              <span style="height:76%"></span>
+              <span style="height:90%"></span>
+              <span style="height:48%"></span>
+              <span style="height:62%"></span>
+            </div>
+            <p style="font-size:0.8rem;color:#c9f7ef;">Listening offline · saved on device</p>
+          </div>
+          <div class="hl-note-entry">
+            <strong>07:42 · Canal morning walk</strong>
+            <p>Warm cedar air near Philosopher's Path. Picked up sesame toast at the corner bakery before the rain started.</p>
+          </div>
+          <div class="hl-note-entry">
+            <strong>13:15 · Coffee stop reminder</strong>
+            <p>Dark roast pour-over was bright and nutty. Ask about the winter ceramic mug drop next visit.</p>
+          </div>
+        </div>
+        <div class="hl-float-chip">
+          Saved to Journal
+          <span>3 moments · synced in 0.4s</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" aria-labelledby="story-heading">
+      <div class="hl-sec-head">
+        <span class="status-pill"><span class="status-dot"></span><span>How a note happens</span></span>
+        <h2 id="story-heading">From fleeting moment to lasting page</h2>
+        <p>Typing long paragraphs on a phone breaks the moment. Fieldnote turns quick voice clips into calm, readable entries automatically.</p>
+      </div>
+      <div class="hl-story-grid">
+        <article class="hl-story-card">
+          <span class="hl-step-tag">Step 01</span>
+          <h3>Speak on the move</h3>
+          <p>Tap once from your lock screen and talk naturally while walking, cooking, or stepping off a train.</p>
+        </article>
+        <article class="hl-story-card">
+          <span class="hl-step-tag">Step 02</span>
+          <h3>Clean summary card</h3>
+          <p>Filler words disappear and a short title, timestamp, and location tag attach neatly to your clip.</p>
+        </article>
+        <article class="hl-story-card">
+          <span class="hl-step-tag">Step 03</span>
+          <h3>Search years later</h3>
+          <p>Find any cafe name, book quote, or trip tip in an instant across your entire private archive.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <div class="hl-sec-head">
+        <span class="status-pill"><span class="status-dot"></span><span>Thoughtful craft</span></span>
+        <h2 id="features-heading">Designed for quiet longevity</h2>
+      </div>
+      <div class="hl-bento">
+        <article class="hl-bento-card is-wide">
+          <span class="hl-icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+          </span>
+          <h3>Works completely offline</h3>
+          <p>Take Fieldnote onto long flights, mountain trails, or subway tunnels. Every voice note writes straight to local storage first and syncs silently when you return to Wi-Fi.</p>
+        </article>
+        <article class="hl-bento-card">
+          <span class="hl-icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </span>
+          <h3>Yours in plain Markdown</h3>
+          <p>Export any trip folder with embedded audio clips anytime. No lock-in, no proprietary cloud format.</p>
+        </article>
+        <article class="hl-bento-card">
+          <span class="hl-icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <h3>Private by default</h3>
+          <p>Your journals are never scanned for ads, sold to brokers, or turned into public social feeds.</p>
+        </article>
+        <article class="hl-bento-card is-wide">
+          <span class="hl-icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <h3>Instant timeline &amp; place recall</h3>
+          <p>Browse memories by season, city, or spoken keyword without wading through cluttered dashboards or streak notifications.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="voices-heading">
+      <div class="hl-sec-head">
+        <h2 id="voices-heading">Notes from early travelers</h2>
+      </div>
+      <div class="hl-voices">
+        <blockquote class="hl-voice">
+          <p>"I stopped abandoning travel journals on day three. Speaking a twenty-second recap on the walk back to the hotel actually sticks."</p>
+          <div class="hl-author"><span class="hl-avatar">ML</span><span>Maya L. · Illustrator</span></div>
+        </blockquote>
+        <blockquote class="hl-voice">
+          <p>"Offline export to Markdown sold me immediately. All my audio memories live cleanly inside my own folder backup."</p>
+          <div class="hl-author"><span class="hl-avatar">TK</span><span>Taro K. · Architect</span></div>
+        </blockquote>
+        <blockquote class="hl-voice">
+          <p>"Finally an app that feels like a quiet notebook instead of a noisy productivity cockpit."</p>
+          <div class="hl-author"><span class="hl-avatar">HR</span><span>Hannah R. · Writer</span></div>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="hl-faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" style="font-size:clamp(1.45rem,2.6vw,1.9rem);margin-bottom:0.25rem;">Frequently asked questions</h2>
+      <details>
+        <summary>Does Fieldnote work without cell service?</summary>
+        <p>Yes. Every clip saves directly on your device first and syncs quietly whenever you reconnect.</p>
+      </details>
+      <details>
+        <summary>Can I export my journals anytime?</summary>
+        <p>Export a single entry or your entire archive as plain Markdown folders with audio attachments in one tap.</p>
+      </details>
+      <details>
+        <summary>Is there a free plan to try it out?</summary>
+        <p>The free tier includes unlimited text entries and 30 minutes of voice summaries every month with no card required.</p>
+      </details>
+    </section>
+
+    <section id="download" class="hl-cta-band">
+      <h2>Keep a calmer archive of where you have been</h2>
+      <p>Start Fieldnote free today and turn everyday walks into a searchable collection of stories you will actually revisit.</p>
+      <a href="/styles/" class="btn btn-primary">Explore more landing styles</a>
+      <p class="hl-platforms">Available for iOS · Android · Web · Offline PWA</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <svg class="logo-mark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+        </svg>
+        <span>VanillaSSG</span>
+      </div>
+      <p class="footer-tagline">Zero-hydration static site architecture.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer Navigation">
+      <a href="/">Home</a>
+      <a href="/styles/">Styles</a>
+      <a href="/items/">Items</a>
+      <a href="/ui-ux-playbook.html">UI/UX Playbook</a>
+      <a href="/about.html">About</a>
+      <a href="/changelog.html">Changelog</a>
+      <a href="https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-credit">
+      <span>&copy; 2026 VanillaSSG Starter. Made with</span>
+      <svg class="heart-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-label="love">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+      </svg>
+      <span>by <a href="https://buymeacoffee.com/samseen" target="_blank" rel="noopener noreferrer">SamSeen</a>.</span>
+    </p>
+    <div class="footer-legal">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen/issues" target="_blank" rel="noopener noreferrer">Contact ↗</a>
+    </div>
+  </div>
+</footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

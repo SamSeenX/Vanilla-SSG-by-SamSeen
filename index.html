@@ -57,10 +57,10 @@
     <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
       <ul class="nav-list">
         <li><a href="/" class="nav-link active" aria-current="page">Home</a></li>
+        <li><a href="/styles/" class="nav-link">Styles</a></li>
         <li><a href="/items/" class="nav-link">Items</a></li>
         <li><a href="/about.html" class="nav-link">About</a></li>
         <li><a href="/changelog.html" class="nav-link">Changelog</a></li>
-        <li><a href="https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen/issues" class="nav-link" target="_blank" rel="noopener noreferrer">Contact</a></li>
         <li><a href="https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen" class="nav-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
       </ul>
     </nav>
@@ -102,6 +102,9 @@
           </svg>
           <span>Explore demo pages</span>
         </a>
+        <a href="/styles/" class="btn btn-secondary">
+          <span>Browse 9 styles</span>
+        </a>
         <a href="/ui-ux-playbook.html" class="btn btn-secondary">
           <span>UI/UX Playbook</span>
         </a>
@@ -121,10 +124,15 @@
       </div>
 
       <div class="hero-tray">
-        <picture class="responsive-figure">
+        <picture class="responsive-figure hero-img-light">
           <source type="image/avif" srcset="/images/480w/hero-architecture.avif 480w, /images/768w/hero-architecture.avif 768w, /images/1200w/hero-architecture.avif 1200w" sizes="(max-width: 480px) 480px, (max-width: 1024px) 768px, 1072px">
           <source type="image/webp" srcset="/images/480w/hero-architecture.webp 480w, /images/768w/hero-architecture.webp 768w, /images/1200w/hero-architecture.webp 1200w" sizes="(max-width: 480px) 480px, (max-width: 1024px) 768px, 1072px">
           <img src="/images/768w/hero-architecture.jpg" alt="VanillaSSG Zero-Hydration Architecture Blueprint" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async">
+        </picture>
+        <picture class="responsive-figure hero-img-dark">
+          <source type="image/avif" srcset="/images/480w/hero-architecture-dark.avif 480w, /images/768w/hero-architecture-dark.avif 768w, /images/1200w/hero-architecture-dark.avif 1200w" sizes="(max-width: 480px) 480px, (max-width: 1024px) 768px, 1072px">
+          <source type="image/webp" srcset="/images/480w/hero-architecture-dark.webp 480w, /images/768w/hero-architecture-dark.webp 768w, /images/1200w/hero-architecture-dark.webp 1200w" sizes="(max-width: 480px) 480px, (max-width: 1024px) 768px, 1072px">
+          <img src="/images/768w/hero-architecture-dark.jpg" alt="VanillaSSG Zero-Hydration Architecture Blueprint (Dark)" width="1200" height="675" loading="lazy" decoding="async">
         </picture>
       </div>
     </section>
@@ -145,6 +153,50 @@
       <div class="spec-cell">
         <div class="spec-value">&lt;200</div>
         <div class="spec-label">Lines per file</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="styles-showcase-heading">
+      <div class="section-head">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>Multi-style archetypes</span>
+        </div>
+        <h2 id="styles-showcase-heading">Landing page styles beyond devtools</h2>
+      </div>
+      <p class="section-subtitle">Do not default every site to a benchmark sheet. Pick from 9 responsive archetypes with isolated CSS, or craft a custom layout from scratch.</p>
+
+      <div class="ledger-grid">
+        <a href="/styles/hero-launch.html" class="ledger-item">
+          <span class="ledger-meta">App / SaaS</span>
+          <h3>Big Hero Launch</h3>
+          <p>Cinematic full-width hero, preview mockup, benefit split, FAQ accordion, and CTA band.</p>
+        </a>
+        <a href="/styles/magazine.html" class="ledger-item">
+          <span class="ledger-meta">Editorial / Blog</span>
+          <h3>Editorial Magazine</h3>
+          <p>Serif masthead, cover story with side rail, 3-column reading feed, and newsletter strip.</p>
+        </a>
+        <a href="/styles/directory.html" class="ledger-item">
+          <span class="ledger-meta">Catalog / Hub</span>
+          <h3>Web Directory</h3>
+          <p>Instant client-side search, category pills, resource cards, and empty-state feedback.</p>
+        </a>
+        <a href="/styles/cozy-pastel.html" class="ledger-item">
+          <span class="ledger-meta">Anime / Lifestyle</span>
+          <h3>Cozy Pastel</h3>
+          <p>Warm cream, blush, sage, and lavender surfaces with gentle rounded storytelling cards.</p>
+        </a>
+        <a href="/styles/showcase.html" class="ledger-item">
+          <span class="ledger-meta">Game / Software</span>
+          <h3>Game &amp; App Showcase</h3>
+          <p>Key-art stage with big Play Online and Download CTAs, store links, trailer frame, and specs.</p>
+        </a>
+        <a href="/styles/" class="ledger-item">
+          <span class="ledger-meta">All 9 + Custom</span>
+          <h3>Explore full gallery →</h3>
+          <p>Also includes Playful, Visual Studio, Service &amp; Booking, and Technical Spec with live previews.</p>
+        </a>
       </div>
     </section>
 
@@ -325,6 +377,7 @@
     </div>
     <nav class="footer-links" aria-label="Footer Navigation">
       <a href="/">Home</a>
+      <a href="/styles/">Styles</a>
       <a href="/items/">Items</a>
       <a href="/ui-ux-playbook.html">UI/UX Playbook</a>
       <a href="/about.html">About</a>

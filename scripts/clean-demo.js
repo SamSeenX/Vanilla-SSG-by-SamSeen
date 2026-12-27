@@ -20,6 +20,58 @@ const ITEMS_DIR = resolve(ROOT_DIR, 'items');
 const OG_DIR = resolve(ROOT_DIR, 'public', 'og');
 const SITE_CONFIG_PATH = resolve(__dirname, 'site-config.js');
 const DICT_PATH = resolve(__dirname, 'cross-reference-dict.js');
+const NAV_PATH = resolve(ROOT_DIR, 'src', 'core', 'templates', 'nav.js');
+const FOOTER_PATH = resolve(ROOT_DIR, 'src', 'core', 'templates', 'footer.js');
+
+const TEMPLATE_ONLY_PAGES = ['ui-ux-playbook.html', 'changelog.html'];
+const TEMPLATE_ONLY_DIRS = ['styles'];
+
+const CLEAN_NAV = `export const NAV_ITEMS = [
+  { label: 'Home', href: '/' },
+  { label: 'About', href: '/about.html' }
+];
+
+export function getNavHtml(currentPath = '/') {
+  const navLinks = NAV_ITEMS.map((item) => {
+    const isRoot = item.href === '/';
+    const isActive = isRoot
+      ? (currentPath === '/' || currentPath === '/index.html')
+      : currentPath.startsWith(item.href);
+    const activeAttr = isActive ? ' class="nav-link active" aria-current="page"' : ' class="nav-link"';
+    return \`<li><a href="\${item.href}"\${activeAttr}>\${item.label}</a></li>\`;
+  }).join('\\n        ');
+
+  return \`<nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+      <ul class="nav-list">
+        \${navLinks}
+      </ul>
+    </nav>\`;
+}
+`;
+
+const CLEAN_FOOTER = `export function getFooterHtml() {
+  const currentYear = new Date().getFullYear();
+  return \`<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-logo"><span>MySite</span></div>
+      <p class="footer-tagline">Fast, minimalist static website.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer Navigation">
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-credit"><span>&copy; \${currentYear} MySite. All rights reserved.</span></p>
+    <div class="footer-legal">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+    </div>
+  </div>
+</footer>\`;
+}
+`;
 
 const STARTER_ARTICLE = `---
 id: hello-world
@@ -89,11 +141,23 @@ export function cleanDemo() {
     ogFiles.forEach(f => fs.unlinkSync(resolve(OG_DIR, f)));
   }
 
-  // 4. Reset site-config.js and cross-reference-dict.js
+  // 4. Remove template-only demo pages and directories
+  TEMPLATE_ONLY_PAGES.forEach(page => {
+    const full = resolve(ROOT_DIR, page);
+    if (fs.existsSync(full)) fs.unlinkSync(full);
+  });
+  TEMPLATE_ONLY_DIRS.forEach(dir => {
+    const full = resolve(ROOT_DIR, dir);
+    if (fs.existsSync(full)) fs.rmSync(full, { recursive: true, force: true });
+  });
+
+  // 5. Reset site-config.js, cross-reference-dict.js, nav.js, and footer.js
   fs.writeFileSync(SITE_CONFIG_PATH, CLEAN_SITE_CONFIG, 'utf8');
   fs.writeFileSync(DICT_PATH, CLEAN_DICT, 'utf8');
+  fs.writeFileSync(NAV_PATH, CLEAN_NAV, 'utf8');
+  fs.writeFileSync(FOOTER_PATH, CLEAN_FOOTER, 'utf8');
 
-  // 5. Rebuild starter assets
+  // 6. Rebuild starter assets
   generateOgCards();
   generatePages();
   generateRobots();

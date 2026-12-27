@@ -1,0 +1,179 @@
+/* Archetype: Editorial / Magazine */
+.mag-masthead {
+  border-bottom: 1px solid var(--color-border);
+  padding: clamp(2rem, 5vw, 3.5rem) 0 1.75rem;
+  margin-bottom: 2.25rem;
+}
+
+.mag-masthead-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.mag-masthead h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.4rem, 6vw, 4.25rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin-top: 0.75rem;
+  color: var(--color-ink);
+}
+
+.mag-lead-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: clamp(1.5rem, 4vw, 2.75rem);
+  margin-bottom: 3rem;
+}
+
+.mag-cover {
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.mag-cover-art {
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, #d7e3dc 0%, #c6d5cb 45%, #efe3d2 100%);
+  display: flex;
+  align-items: flex-end;
+  padding: 1.5rem;
+}
+
+:root[data-ui='graphite'] .mag-cover-art {
+  background: linear-gradient(135deg, #1f2e2b 0%, #2c3539 55%, #3d3126 100%);
+}
+
+.mag-issue-badge {
+  background: rgba(255, 255, 255, 0.9);
+  color: #172026;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.mag-cover-body {
+  padding: clamp(1.35rem, 3vw, 2rem);
+}
+
+.mag-kicker {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-accent-2-ink);
+  display: inline-block;
+  margin-bottom: 0.45rem;
+}
+
+.mag-cover-body h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+  line-height: 1.18;
+  margin-bottom: 0.75rem;
+}
+
+.mag-cover-body p {
+  color: var(--color-muted);
+  margin-bottom: 1rem;
+}
+
+.mag-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mag-rail-item {
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  padding: 1.25rem;
+}
+
+.mag-rail-item h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.2rem;
+  line-height: 1.28;
+  margin-bottom: 0.45rem;
+}
+
+.mag-rail-item p {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.mag-feed {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin: 1.25rem 0 3rem;
+}
+
+.mag-story {
+  padding-top: 1rem;
+  border-top: 2px solid var(--color-border);
+}
+
+.mag-story h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.15rem;
+  margin: 0.35rem 0 0.45rem;
+}
+
+.mag-story p {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.mag-newsletter {
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-card);
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 3rem;
+}
+
+.mag-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.mag-input {
+  min-height: var(--touch-min);
+  padding: 0 1rem;
+  border-radius: var(--radius-chip);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  min-width: min(100%, 240px);
+}
+
+@media (max-width: 900px) {
+  .mag-lead-grid {
+    grid-template-columns: 1fr;
+  }
+  .mag-feed {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .mag-feed {
+    grid-template-columns: 1fr;
+  }
+}

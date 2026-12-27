@@ -5,6 +5,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [1.4.0] - 2026-12-27
+
+### Added
+- **9 Landing Page Archetypes & Gallery (`/styles/`)**: Added live responsive demos for Technical Spec (`/`), Big Hero Launch (`/styles/hero-launch.html`), Editorial Magazine (`/styles/magazine.html`), Web Directory (`/styles/directory.html` with `0.94 KB` vanilla JS live search & category filter), Cozy Pastel (`/styles/cozy-pastel.html`), Playful & Tactile (`/styles/playful.html`), Visual Studio (`/styles/studio.html`), Game & App Showcase (`/styles/showcase.html` with Play Online, Download, and Store CTAs), and Service & Booking (`/styles/service.html`).
+- **ZenIMG Brand Assets (Light & Dark)**: Generated fresh theme-matched Calm Paper Studio and Dark Graphite Studio architecture hero graphics (`hero-architecture.png`, `hero-architecture-dark.png`) plus updated `og-image.png` and `og-thumbnail.png` using `SamSeenX/ZenIMG`.
+- **Multi-Bundle Asset Inliner**: Extracted `scripts/vite-inliner.js` so each archetype's isolated CSS (`1.92 KB` to `6.24 KB` raw) and JS inline cleanly without expanding `main.css` past the 24 KB Lighthouse budget.
+
+### Changed
+- **Upgraded `scripts/clean-demo.js`**: `npm run clean:demo` now also removes template-only pages/dirs (`ui-ux-playbook.html`, `changelog.html`, `styles/`) and resets `nav.js` and `footer.js` to minimal generic links so new sites never leak demo content.
+- **Navigation, Footer & Sitemap**: Added `/styles/` links in `nav.js`, `footer.js`, and `index.html`, and extended `scripts/generate-sitemap.js` to index all `/styles/` routes (19 canonical URLs total).
+
+---
+
 ## [1.3.1] - 2026-12-07
 
 ### Fixed

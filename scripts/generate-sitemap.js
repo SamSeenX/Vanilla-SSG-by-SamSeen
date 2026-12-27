@@ -76,6 +76,24 @@ function findHtmlPages() {
     });
   }
 
+  // Scan styles directory for landing page archetype gallery & demos
+  const stylesDir = resolve(ROOT_DIR, 'styles');
+  if (fs.existsSync(stylesDir)) {
+    fs.readdirSync(stylesDir, { withFileTypes: true }).forEach(entry => {
+      if (entry.isFile() && entry.name.endsWith('.html')) {
+        const stylePath = resolve(stylesDir, entry.name);
+        const stat = fs.statSync(stylePath);
+        const urlPath = entry.name === 'index.html' ? '/styles/' : `/styles/${entry.name}`;
+        pages.push({
+          loc: `${BASE_URL}${urlPath}`,
+          lastmod: stat.mtime.toISOString().split('T')[0],
+          changefreq: 'weekly',
+          priority: entry.name === 'index.html' ? '0.9' : '0.7'
+        });
+      }
+    });
+  }
+
   return pages;
 }
 

@@ -1,0 +1,163 @@
+/* Archetype: Cozy Pastel / Anime */
+.cozy-shell {
+  --cozy-bg: #fff8f3;
+  --cozy-blush: #fde7ef;
+  --cozy-sage: #e4f2e8;
+  --cozy-lavender: #ede7fb;
+  --cozy-butter: #fff3d6;
+  --cozy-ink: #433645;
+  --cozy-muted: #716173;
+  --cozy-accent: #c85c8e;
+  background: var(--cozy-bg);
+  color: var(--cozy-ink);
+  border-radius: 28px;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  margin: 1.5rem 0 3rem;
+  box-shadow: 0 12px 32px rgba(200, 92, 142, 0.08);
+}
+
+:root[data-ui='graphite'] .cozy-shell {
+  --cozy-bg: #231c26;
+  --cozy-blush: #3b2432;
+  --cozy-sage: #1e332b;
+  --cozy-lavender: #2b243d;
+  --cozy-butter: #3a3020;
+  --cozy-ink: #f7eef3;
+  --cozy-muted: #cab8c5;
+  --cozy-accent: #f49dc1;
+}
+
+.cozy-hero {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(1.5rem, 4vw, 2.5rem);
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.cozy-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--cozy-blush);
+  color: var(--cozy-ink);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.cozy-hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-top: 0.9rem;
+  color: var(--cozy-ink);
+}
+
+.cozy-hero p {
+  color: var(--cozy-muted);
+  margin-top: 0.85rem;
+  max-width: 48ch;
+}
+
+.cozy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.cozy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch-min);
+  padding: 0 1.35rem;
+  border-radius: 999px;
+  font-weight: 600;
+  background: var(--cozy-accent);
+  color: #ffffff;
+}
+
+.cozy-btn:hover {
+  opacity: 0.92;
+  color: #ffffff;
+}
+
+.cozy-btn-soft {
+  background: var(--cozy-lavender);
+  color: var(--cozy-ink);
+}
+
+.cozy-btn-soft:hover {
+  color: var(--cozy-ink);
+}
+
+.cozy-art-card {
+  background: linear-gradient(155deg, var(--cozy-blush), var(--cozy-lavender) 55%, var(--cozy-sage));
+  border-radius: 26px;
+  padding: 2rem;
+  display: grid;
+  gap: 0.85rem;
+  text-align: center;
+}
+
+.cozy-art-note {
+  background: rgba(255, 255, 255, 0.72);
+  color: #433645;
+  border-radius: 18px;
+  padding: 0.9rem 1rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+:root[data-ui='graphite'] .cozy-art-note {
+  background: rgba(20, 16, 22, 0.65);
+  color: #f7eef3;
+}
+
+.cozy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.1rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.cozy-card {
+  border-radius: 22px;
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.cozy-card.is-blush { background: var(--cozy-blush); }
+.cozy-card.is-sage { background: var(--cozy-sage); }
+.cozy-card.is-butter { background: var(--cozy-butter); }
+
+.cozy-card h3 {
+  font-size: 1.1rem;
+  color: var(--cozy-ink);
+}
+
+.cozy-card p {
+  font-size: 0.9rem;
+  color: var(--cozy-muted);
+}
+
+.cozy-quote {
+  background: var(--cozy-lavender);
+  border-radius: 22px;
+  padding: 1.5rem 1.75rem;
+  text-align: center;
+  font-size: 1.02rem;
+  color: var(--cozy-ink);
+}
+
+@media (max-width: 820px) {
+  .cozy-hero,
+  .cozy-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -16,5 +16,11 @@
     "width": 2400,
     "height": 1260,
     "hasAlpha": false
+  },
+  "hero-architecture-dark": {
+    "aspectRatio": 1.7778,
+    "width": 2400,
+    "height": 1350,
+    "hasAlpha": false
   }
 }

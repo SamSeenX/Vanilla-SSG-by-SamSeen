@@ -18,6 +18,7 @@ export function getFooterHtml() {
     </div>
     <nav class="footer-links" aria-label="Footer Navigation">
       <a href="/">Home</a>
+      <a href="/styles/">Styles</a>
       <a href="/items/">Items</a>
       <a href="/ui-ux-playbook.html">UI/UX Playbook</a>
       <a href="/about.html">About</a>

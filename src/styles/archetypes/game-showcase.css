@@ -1,0 +1,131 @@
+/* Archetype: Game / App / Software Showcase */
+.gs-breadcrumb { margin-top: 1.25rem; font-size: 0.86rem; color: var(--color-muted); }
+
+.gs-stage {
+  position: relative; overflow: hidden; border-radius: 30px; margin: 1rem 0 2.25rem;
+  padding: clamp(2.5rem, 6vw, 4.75rem) clamp(1.5rem, 4.5vw, 4rem);
+  background:
+    radial-gradient(circle at 78% 18%, rgba(251, 146, 60, 0.24), transparent 42%),
+    radial-gradient(circle at 18% 85%, rgba(45, 212, 191, 0.18), transparent 46%),
+    linear-gradient(155deg, #0b0e13 0%, #151b24 55%, #0e141c 100%);
+  color: #f4f6f9;
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(1.75rem, 4vw, 3rem); align-items: center;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.34);
+}
+
+.gs-meta-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.15rem; }
+.gs-chip {
+  font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09); border: 1px solid rgba(255, 255, 255, 0.14); color: #e2e8f0;
+}
+.gs-chip.is-live { background: rgba(251, 146, 60, 0.2); border-color: rgba(251, 146, 60, 0.4); color: #fdba74; }
+
+.gs-stage h1 {
+  font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 0.98; letter-spacing: -0.04em;
+  color: #ffffff; font-weight: 800;
+}
+.gs-lead {
+  font-size: clamp(1rem, 1.8vw, 1.16rem); line-height: 1.55;
+  color: rgba(244, 246, 249, 0.8); margin-top: 1rem; max-width: 48ch;
+}
+
+.gs-cta-row { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 1.75rem; }
+.gs-btn-play {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+  min-height: 52px; padding: 0 1.65rem; border-radius: 14px;
+  background: #fb923c; color: #1a0f05; font-weight: 800; font-size: 1rem;
+  box-shadow: 0 10px 26px rgba(251, 146, 60, 0.32);
+  transition: transform var(--transition-fast), background var(--transition-fast);
+}
+.gs-btn-play:hover { background: #fdba74; color: #1a0f05; transform: translateY(-2px); }
+.gs-btn-dl {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+  min-height: 52px; padding: 0 1.5rem; border-radius: 14px;
+  background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff; font-weight: 700; font-size: 0.98rem;
+}
+.gs-btn-dl:hover { background: rgba(255, 255, 255, 0.18); color: #ffffff; }
+
+.gs-stores { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.35rem; }
+.gs-store-btn {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  min-height: 40px; padding: 0 0.95rem; border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f1f5f9; font-size: 0.84rem; font-weight: 600;
+}
+.gs-store-btn:hover { background: rgba(255, 255, 255, 0.14); color: #ffffff; }
+
+/* Trailer Preview Card */
+.gs-trailer {
+  aspect-ratio: 16 / 10; border-radius: 22px; overflow: hidden; position: relative;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(251, 146, 60, 0.28), transparent 55%),
+    linear-gradient(160deg, #1b2430 0%, #0f1720 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem;
+  padding: 1.25rem;
+}
+.gs-play-ring {
+  width: 64px; height: 64px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center;
+  color: #ffffff;
+}
+.gs-trailer-cap { font-size: 0.82rem; font-weight: 600; color: rgba(244, 246, 249, 0.8); }
+
+/* Screenshot Strip */
+.gs-shots {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 3.5rem;
+}
+.gs-shot {
+  aspect-ratio: 16 / 9; border-radius: 18px; padding: 1.15rem;
+  display: flex; align-items: flex-end; color: #f8fafc; font-weight: 700; font-size: 0.9rem;
+  box-shadow: var(--card-shadow);
+}
+.gs-shot.is-a { background: linear-gradient(145deg, #1f2937, #0f766e); }
+.gs-shot.is-b { background: linear-gradient(145deg, #3b1d2e, #b45309); }
+.gs-shot.is-c { background: linear-gradient(145deg, #172554, #334155); }
+
+/* Pillars & Split */
+.gs-sec-title { font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.025em; margin-bottom: 1.25rem; }
+.gs-pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; margin-bottom: 3.5rem; }
+.gs-pillar {
+  background: var(--color-surface); border: var(--card-border); border-radius: 20px;
+  box-shadow: var(--card-shadow); padding: 1.45rem; display: grid; gap: 0.5rem; align-content: start;
+}
+.gs-pillar-icon {
+  width: 38px; height: 38px; border-radius: 11px;
+  background: var(--color-accent-2-soft); color: var(--color-accent-2-ink);
+  display: inline-flex; align-items: center; justify-content: center; margin-bottom: 0.25rem;
+}
+.gs-pillar h3 { font-size: 1.1rem; color: var(--color-ink); }
+.gs-pillar p { font-size: 0.91rem; color: var(--color-muted); }
+
+.gs-split {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 3.5rem;
+}
+.gs-panel {
+  background: var(--color-surface); border: var(--card-border); border-radius: 22px;
+  box-shadow: var(--card-shadow); padding: 1.65rem; display: grid; gap: 0.8rem;
+}
+.gs-spec-row {
+  display: flex; justify-content: space-between; gap: 1rem; padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--color-border); font-size: 0.92rem;
+}
+.gs-spec-row:last-child { border-bottom: none; padding-bottom: 0; }
+.gs-spec-row span { color: var(--color-muted); }
+.gs-spec-row strong { color: var(--color-ink); text-align: right; }
+
+.gs-bottom-cta {
+  background: linear-gradient(145deg, #10161e 0%, #17232b 100%);
+  color: #f4f6f9; border-radius: 26px; padding: clamp(2.25rem, 5vw, 3.5rem) 1.5rem;
+  text-align: center; margin-bottom: 3rem;
+}
+.gs-bottom-cta h2 { font-size: clamp(1.65rem, 3.4vw, 2.35rem); color: #ffffff; }
+.gs-bottom-cta p { color: rgba(244, 246, 249, 0.78); margin: 0.6rem auto 1.5rem; max-width: 50ch; }
+.gs-bottom-cta .gs-cta-row, .gs-bottom-cta .gs-stores { justify-content: center; }
+
+@media (max-width: 880px) {
+  .gs-stage, .gs-shots, .gs-pillars, .gs-split { grid-template-columns: 1fr; }
+}
