@@ -5,7 +5,7 @@
     {
       "identifier": "urn:air:ssg.samseen.dev:server:documentation",
       "displayName": "VanillaSSG Static Documentation & Knowledge Catalog",
-      "type": "text/markdown",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://ssg.samseen.dev/llms.txt",
       "description": "High-performance, zero-hydration static site generator architecture blueprint, guides, and technical reference.",
       "version": "1.2.0",

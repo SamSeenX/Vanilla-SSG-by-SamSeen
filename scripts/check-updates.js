@@ -70,12 +70,25 @@ async function fetchLatestRelease() {
     });
     clearTimeout(timeoutId);
 
-    if (!res.ok) return null;
-    const data = await res.json();
-    const tag = data.tag_name || data.name || '';
-    const cleanTag = tag.replace(/^v/, '');
-    if (cleanTag) writeCache(cleanTag);
-    return cleanTag;
+    if (res.ok) {
+      const data = await res.json();
+      const tag = (data.tag_name || data.name || '').replace(/^v/, '');
+      if (tag) {
+        writeCache(tag);
+        return tag;
+      }
+    }
+
+    const pkgRes = await fetch(`https://raw.githubusercontent.com/${REPO}/main/package.json`, {
+      signal: controller.signal,
+      headers: { 'User-Agent': 'vanilla-ssg-update-checker' }
+    });
+    clearTimeout(timeoutId);
+    if (!pkgRes.ok) return null;
+    const pkg = await pkgRes.json();
+    const version = (pkg.version || '').replace(/^v/, '');
+    if (version) writeCache(version);
+    return version || null;
   } catch {
     clearTimeout(timeoutId);
     return null;
@@ -87,14 +100,15 @@ async function checkUpdates() {
   const latest = await fetchLatestRelease();
 
   if (latest && compareVersions(latest, current) > 0) {
-    const msg = `⚡ VanillaSSG update available: v${current} → v${latest}\nRun 'npm run update' or merge upstream/main to apply.`;
-    const border = '─'.repeat(58);
-    console.log(`\n┌${border}┐`);
-    msg.split('\n').forEach(line => {
-      const padded = line.padEnd(56, ' ');
-      console.log(`│  ${padded}│`);
-    });
-    console.log(`└${border}┘\n`);
+    const changelogUrl = `https://github.com/${REPO}/blob/main/CHANGELOG.md`;
+    const msg = [
+      `VanillaSSG update available: v${current} -> v${latest}`,
+      `Changelog: ${changelogUrl}`,
+      `Run 'npm run update' or merge upstream/main to apply.`
+    ];
+    console.log(`\n  [Update] ${msg[0]}`);
+    console.log(`           ${msg[1]}`);
+    console.log(`           ${msg[2]}\n`);
   }
 }
 

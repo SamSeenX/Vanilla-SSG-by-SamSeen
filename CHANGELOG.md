@@ -5,6 +5,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [1.4.1] - 2026-12-27
+
+### Fixed
+- **ARD Manifest Media Type**: Updated `public/.well-known/ard.json` `text/markdown` entry to include `profile="urn:air:agent-skills"` to satisfy Lighthouse 13 CLI validation (Agentic Browsing 100/100).
+- **Upstream Update Checker Fallback**: Updated `scripts/check-updates.js` to fall back to `raw.githubusercontent.com/SamSeenX/Vanilla-SSG-by-SamSeen/main/package.json` when no formal GitHub Release exists, and print the upstream `CHANGELOG.md` URL when a newer version is available.
+- **Git Hygiene Safeguard**: Added `*.report.html`, `*.report.json`, and `temp/` to `.gitignore` so Lighthouse reports and draft ZenIMG SVGs are never committed accidentally.
+
+---
+
 ## [1.4.0] - 2026-12-27
 
 ### Added
