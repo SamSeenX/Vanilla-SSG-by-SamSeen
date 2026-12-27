@@ -5,6 +5,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [1.5.0] - 2026-12-27
+
+### Added
+- **Pre-Flight Health Checker (`npm run check`)**: Added `scripts/check-health.js` validating sub-200-line `.js`/`.css` limits, `public/.well-known/ard.json` schema compliance, `public/llms.txt` header, and broken internal HTML links.
+- **Local & Live Lighthouse Runner (`npm run audit`)**: Added `scripts/run-audit.js` running headless Lighthouse against local `vite preview` (or a live URL) with clean ANSI output and zero stray root report files.
+- **Interactive Site Initializer (`npm run init`)**: Added `scripts/init-site.js` zero-dependency CLI prompting for site name, domain, archetype (1-9), and default theme, then running `clean:demo` and configuring `site-config.js`.
+- **Drop-In UI Snippets (`docs/SNIPPETS.md`)**: Added reusable FAQ accordion, 2-tier pricing grid, cookie-free analytics slot, and minimal PWA manifest starter.
+- **ZenIMG Archetype Artwork & Thumbnails**: Added `showcase-keyart.png` and `magazine-cover.png` (compiled via `scripts/optimize-images.js`), plus 14 lightweight `public/media/*.png` thumbnails for `styles/directory.html` (6), `styles/studio.html` (4), `styles/showcase.html` (3), and `styles/cozy-pastel.html` (1).
+- **Theme-Aware Monochrome Icons**: Added crisp inline SVG icons to `styles/service.html`, `styles/cozy-pastel.html`, and `styles/playful.html`.
+
+### Fixed
+- **Directory Thumbnail Aspect Ratio**: Added `height: auto` to `.dir-thumb` in `src/styles/archetypes/directory.css` so HTML `width`/`height` attributes never stretch or crop card previews vertically.
+
+### Changed
+- **Synced `/ai` Prompt & Skill**: Updated `ai/index.html` and `vanilla-ssg-samseen` skill to instruct using `SamSeenX/ZenIMG` for images, infographics, diagrams, icons, favicons, and OG cards plus enforcing `width: 100%; height: auto; aspect-ratio` constraints.
+
+---
+
 ## [1.4.3] - 2026-12-27
 
 ### Changed
