@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [1.4.3] - 2026-12-27
+
+### Changed
+- **Theme-Universal Favicons (ZenIMG)**: Replaced legacy dark neon-green `favicon.svg`, `apple-touch-icon.png` (180x180), and `favicon.ico` (32x32) with a balanced deep teal (`#0f766e`), white bolt, and coral dot (`#ff6440`) mark that reads cleanly on both light and dark browser tabs.
+
+---
+
 ## [1.4.2] - 2026-12-27
 
 ### Added
