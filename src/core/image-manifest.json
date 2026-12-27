@@ -22,5 +22,17 @@
     "width": 2400,
     "height": 1350,
     "hasAlpha": false
+  },
+  "magazine-cover": {
+    "aspectRatio": 1.6,
+    "width": 1200,
+    "height": 750,
+    "hasAlpha": false
+  },
+  "showcase-keyart": {
+    "aspectRatio": 1.6,
+    "width": 1200,
+    "height": 750,
+    "hasAlpha": false
   }
 }

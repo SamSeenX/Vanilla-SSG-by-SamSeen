@@ -82,11 +82,21 @@
   border: var(--card-border);
   border-radius: var(--radius-card);
   box-shadow: var(--card-shadow);
-  padding: 1.25rem;
+  padding: 1.1rem;
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
   transition: transform var(--transition-fast);
+}
+
+.dir-thumb {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 12px;
+  background: var(--color-surface-alt);
+  display: block;
 }
 
 .dir-card:hover {
