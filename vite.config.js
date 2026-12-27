@@ -3,6 +3,7 @@ import { resolve } from 'path';
 import { defineConfig } from 'vite';
 import { getHeaderHtml, getFooterHtml } from './src/core/layout-template.js';
 import { smartAssetInlinerPlugin } from './scripts/vite-inliner.js';
+import { GA_MEASUREMENT_ID } from './scripts/site-config.js';
 
 function getHtmlInputs() {
   const inputs = {};
@@ -71,6 +72,14 @@ function layoutConsistencyPlugin(isProd) {
       }
       if (headerRegex.test(result)) result = result.replace(headerRegex, header);
       if (footerRegex.test(result)) result = result.replace(footerRegex, footer);
+
+      if (isProd && GA_MEASUREMENT_ID && !result.includes(GA_MEASUREMENT_ID)) {
+        const gaSnippet = [
+          `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}"></script>`,
+          `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');</script>`
+        ].join('');
+        result = result.replace('</head>', `${gaSnippet}</head>`);
+      }
 
       return isProd ? minifyHtml(result) : result;
     }
