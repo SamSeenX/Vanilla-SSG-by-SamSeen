@@ -5,4 +5,7 @@ dist/
 .env
 .env.local
 MAINTAINER_GUIDE.md
+*.report.html
+*.report.json
+temp/
 
